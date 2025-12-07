@@ -1,0 +1,8 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin: 0; padding: 16px; background:#f6f7fb; color:#111; }
+.app header { margin-bottom: 10px; }
+.editor { display:flex; gap:20px; align-items:flex-start; }
+.controls { width:360px; padding:12px; background:#fff; border-radius:12px; box-shadow:0 6px 18px rgba(10,10,10,0.06); }
+.preview { flex:1; padding:12px; background:#fff; border-radius:12px; box-shadow:0 6px 18px rgba(10,10,10,0.04); }
+.range-row { display:flex; gap:8px; align-items:center; margin:10px 0; }
+.buttons { display:flex; gap:8px; margin-top:12px; }
+button { padding:8px 12px; border-radius:8px; border:1px solid #ddd; background:#fff; cursor:pointer; }
